@@ -33,7 +33,7 @@
         android:paddingHorizontal="50dp">
 
         <Button
-            android:text="@string/cold_drinks"
+            android:text="@string/antojitos"
             android:textAllCaps="true"
             android:textColor="@color/white"
             android:background="@drawable/first_gradient"
@@ -43,10 +43,10 @@
             android:layout_columnWeight="1"
             android:textSize="@dimen/menu_buttons_text"
             android:paddingVertical="@dimen/menu_buttons_paddings"
-            android:id="@+id/button_cold_drinks"/>
+            android:id="@+id/button_antojitos"/>
 
         <Button
-            android:text="@string/hot_drinks"
+            android:text="@string/especialidades"
             android:textAllCaps="true"
             android:textColor="@color/white"
             android:background="@drawable/first_gradient"
@@ -56,9 +56,9 @@
             android:layout_columnWeight="1"
             android:textSize="@dimen/menu_buttons_text"
             android:paddingVertical="@dimen/menu_buttons_paddings"
-            android:id="@+id/button_hot_drinks"/>
+            android:id="@+id/button_especialidades"/>
         <Button
-            android:text="@string/sweets"
+            android:text="@string/combinations"
             android:textAllCaps="true"
             android:textColor="@color/white"
             android:background="@drawable/first_gradient"
@@ -68,9 +68,9 @@
             android:layout_columnWeight="1"
             android:textSize="@dimen/menu_buttons_text"
             android:paddingVertical="@dimen/menu_buttons_paddings"
-            android:id="@+id/button_sweets"/>
+            android:id="@+id/button_combinations"/>
         <Button
-            android:text="@string/salties"
+            android:text="@string/tortas"
             android:textAllCaps="true"
             android:textColor="@color/white"
             android:background="@drawable/first_gradient"
@@ -80,9 +80,9 @@
             android:layout_columnWeight="1"
             android:textSize="@dimen/menu_buttons_text"
             android:paddingVertical="@dimen/menu_buttons_paddings"
-            android:id="@+id/button_salties"/>
+            android:id="@+id/button_tortas"/>
         <Button
-            android:text="@string/combos"
+            android:text="@string/sopas"
             android:textAllCaps="true"
             android:textColor="@color/white"
             android:background="@drawable/first_gradient"
@@ -92,9 +92,9 @@
             android:layout_columnWeight="1"
             android:textSize="@dimen/menu_buttons_text"
             android:paddingVertical="@dimen/menu_buttons_paddings"
-            android:id="@+id/button_combos"/>
+            android:id="@+id/button_sopas"/>
         <Button
-            android:text="@string/custom"
+            android:text="@string/drinks"
             android:textAllCaps="true"
             android:textColor="@color/white"
             android:background="@drawable/first_gradient"
@@ -104,7 +104,7 @@
             android:layout_columnWeight="1"
             android:textSize="@dimen/menu_buttons_text"
             android:paddingVertical="@dimen/menu_buttons_paddings"
-            android:id="@+id/button_custom"
+            android:id="@+id/button_drinks"
             tools:ignore="RtlHardcoded,SpUsage" />
 
 
