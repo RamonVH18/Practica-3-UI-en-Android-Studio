@@ -48,6 +48,39 @@ class ProductosActivity : AppCompatActivity() {
             }
             "Especialidades"->{
                 menu.add(Product("Mojarra Frita", R.drawable.mojarra, "Tilapia frita servida con lechuga, cebolla, jitomate, aguacate y tortillas. Fried tilapia served with lettuce, onions, tomatoes, avocado and tortillas.", 17.99 ))
+                menu.add(Product("Ceviche", R.drawable.ceviche, "Servido totopos, cebolla frita, arroz, lechuga y pico de gallo. Served with chips, grill onions, rice, lettuce and pico de gallo.", 6.99 ))
+                menu.add(Product("Botana de Camarones", R.drawable.botanacamarones, "Sin descripcion", 19.99 ))
+                menu.add(Product("Mojarra Frita", R.drawable.coctel, "shrimp, octopus, pico de gallo, avocado, lime and coctel sauce. served cold.", 21.99 ))
+            }
+            "Combinations"-> {
+                menu.add(Product("Traditional Taco Combo", R.drawable.combinationtaco, "Tortilla de maíz y tu carne favorita. Servido con arroz y frijoles. Corn taco, your choice of meat, served with rice and beans.", 6.99 ))
+                menu.add(Product("Mexican Burritos", R.drawable.cominationburros, "Tu carne favorita en una tortilla grande de harina rellena con cebolla frita, pico de gallo,  sour cream, frijoles y acompañado de arroz. Your choice of meat on a big burrito made of flour tortilla with rice, beans, lettuce, grilled onions, pico de gallo, and sour cream.", 13.69 ))
+                menu.add(Product("Los Portales Burrito", R.drawable.burritosportales, "Large flour tortilla filled with grilled cactus, steak, pastor (seasoned pork), grilled onions, rice and beans. Served with a side of lettuce salad, tomatoes, sour cream and guacamole.", 14.59 ))
+                menu.add(Product("Cinco", R.drawable.cinco, "One hard sell taco with your choice of meat, lettuce and cheese. One burrito with your choice of meat, pico de gallo, sour cream, and beans. Served with rice and beans.", 10.99 ))
+                menu.add(Product("Burrito Pepe", R.drawable.burritopepe, "Flour tortilla filled with your choice of meat with beans, lettuce, sour cream, guacamole and pico de gallo. Served with a side of rice.", 10.99 ))
+                menu.add(Product("Fajita Quesadilla", R.drawable.fajitaquesadilla, "Quesadilla extra grande (10 inches), rellena con tu carne favorita, cebolla asada, chile morron. Servida con arroz, frijoles, lechuga, crema y pico de gallo. 10 inches quesadilla filled with your choice of meat, cooked with grilled onions, banana peppers and tomatoes. Served with rice, beas, lettuce, sour cream and pico de gallo.", 14.59 ))
+            }
+            "Tortas"-> {
+                menu.add(Product("Torta Regular", R.drawable.torta, "All tortas come with lettuce, onions, tomatoes, avocado, sour cream, jalapeno pepper and your choice of meat.", 13.39 ))
+                menu.add(Product("Milanesa de Res Torta", R.drawable.tortamilanesa, "Breaded steak", 13.99 ))
+                menu.add(Product("Torta Cubana", R.drawable.tortacubana, "Chorizo, asada, jamon, pastor y queso. Mexican sausage, steak, marinated pork, ham, and cheese.", 14.49 ))
+                menu.add(Product("Torta Mixta", R.drawable.tortamixta, "Chorizo, asada y pastor. Mexican sausage, steak and marinated por.", 13.99 ))
+                menu.add(Product("Small Mexican Torta", R.drawable.smallmexican, "Bolillo bread sandwich with your of meat, shredded lettuce, avocado, tomato, onion and sour cream.", 11.99 ))
+            }
+            "Sopas"-> {
+                menu.add(Product("Caldo de Res", R.drawable.caldores, "Beef ribs and chuck stew with corn, potato, chayote (squash family), cabage, cilantro, onion, zuccini, carrots, lime, and tortillas. DO NOT FORGET OUR SALSA BAR TO MAKE IT MORE FLAVORFULL ", 8.39 ))
+                menu.add(Product("Pozole", R.drawable.pozole, "WEDNSDAY - SUNDAY Pork ribs and bonston butt stew with homminy and oregano. DO NOT FORGET OUR SALSA BAR TO MAKE IT MORE FLAVORFULL. ", 7.99 ))
+                menu.add(Product("Menudo", R.drawable.menudo, "MENUDO Ancestral broth, silky tripe, come together in a bowl that tastes like Sunday mornings, family kitchens, and stories passed down through generations.", 13.99 ))
+                menu.add(Product("Caldo de Camaron", R.drawable.caldocamaron, "Shrimp soup", 13.99 ))
+                menu.add(Product("Sopa de mariscos", R.drawable.sopamariscos, "Seafood soup", 21.99 ))
+            }
+            "Drinks"-> {
+                menu.add(Product("Jarritos", R.drawable.jarritos, "Sin descripcion", 2.75 ))
+                menu.add(Product("Cubetazo", R.drawable.cubetazo, "Sin descripcion", 50.99 ))
+                menu.add(Product("Corona", R.drawable.mexicanbeer, "Sin descripcion", 5.49 ))
+                menu.add(Product("Cubeta six", R.drawable.cubetasix, "Sin descripcion", 54.99 ))
+                menu.add(Product("CaguaMiller", R.drawable.caguama, "Sin descripcion", 9.99 ))
+                menu.add(Product("Michelada", R.drawable.caguamamichelada, "Sin descripcion", 10.99 ))
             }
         }
     }
