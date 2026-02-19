@@ -29,6 +29,28 @@ class ProductosActivity : AppCompatActivity() {
         }
         var menuOption: String? = intent.getStringExtra("menuType")
         agregarProductos(menuOption)
+        var imagen: ImageView = findViewById(R.id.imageView)
+
+        when(menuOption) {
+            "Antojitos"->{
+                imagen.setImageResource(R.drawable.antojitos)
+            }
+            "Especialidades"->{
+                imagen.setImageResource(R.drawable.especialidades)
+            }
+            "Combinations"->{
+                imagen.setImageResource(R.drawable.combinations)
+            }
+            "Tortas"->{
+                imagen.setImageResource(R.drawable.tortas)
+            }
+            "Sopas"->{
+                imagen.setImageResource(R.drawable.sopas)
+            }
+            "Drinks"->{
+                imagen.setImageResource(R.drawable.drinks)
+            }
+        }
 
         var listview: ListView = findViewById(R.id.litview) as ListView
 
